@@ -1,16 +1,44 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**lunabiffi/lunabiffi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 💜 Olá, eu sou a Luna Biffi ✨
 
-Here are some ideas to get you started:
+### Estudante de Administração · Criadora dos addons **Crystal** para World of Warcraft · Música independente e tecnologia 🔮
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📍 Araraquara, SP, Brasil
+
+</div>
+
+---
+
+## 🌙 Sobre mim
+
+Sou estudante de **Administração** e apaixonada por tecnologia, jogos e música. Gosto de criar coisas bonitas, organizadas e úteis — do planejamento à experiência de quem usa.
+
+## 🔮 Projetos Crystal
+
+- 🎮 Criadora dos addons **Crystal** para **World of Warcraft**
+- ✨ Foco em interfaces elegantes, personalização e uma experiência mais mágica dentro do jogo
+- 💜 Um toque roxo em tudo que eu crio
+
+## 🎵 Música
+
+- 🎤 Música independente
+- 🎧 Composição, criação e experimentação sonora
+- 🌌 Arte e tecnologia caminhando juntas
+
+## 🛠️ Interesses
+
+`Administração` · `Tecnologia` · `World of Warcraft` · `Addons` · `Música` · `Design` · `Organização`
+
+## 💌 Onde me encontrar
+
+- 📸 Instagram: [@lunabiffi](https://www.instagram.com/lunabiffi)
+- 🎮 Twitch: [twitch.tv/binaria](https://www.twitch.tv/binaria)
+
+---
+
+<div align="center">
+
+💜 *Criando coisas mágicas com música e tecnologia* ✨
+
+</div>
